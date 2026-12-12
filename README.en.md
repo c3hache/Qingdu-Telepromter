@@ -28,7 +28,6 @@
 
 Open **Releases → v1.0 → Assets** in this repository. Download `Qingdu-v1.0.apk` and open it on your Android phone.The source archives are for developers. You can [verify the APK](#verify-the-apk) before installing it.
 
-If you have a preview signed with the same key, including 1.2.0, install the APK over it to keep your scripts. The first public version is **1.0** and its Android version code is **6**. Uninstalling clears your local library.
 
 ## First take
 
